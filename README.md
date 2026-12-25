@@ -1,0 +1,70 @@
+# Uncensored DeepSeek API pricing
+
+Input and output prices for the uncensored (abliterated) DeepSeek V4.1 Flash 1214 on 12 API providers, in USD per 1M tokens. Checked on December 25, 2026.
+
+This repository is maintained by [Anti-Refusal](https://antirefusal.com/en/), one of the providers in the table. Anti-Refusal charges **$0.075 for input and $0.37 for output**, prepaid from $5 with no subscription.
+
+| Provider | Input | Output | 10M in + 10M out |
+|---|---:|---:|---:|
+| [Anti-Refusal](https://antirefusal.com/en/uncensored-deepseek-api) | $0.075 | $0.37 | $4.45 |
+| [Compute Cheap](https://compute.cheap/docs/pricing) | $0.0938 | $0.375 | $4.69 |
+| [Lutheos](https://lutheos.com/en/models/deepseek-v4.1-flash-abliterated) | $0.10 | $0.40 | $5.00 |
+| [Unlid](https://unlid.ai/models/deepseek-v4.1-flash-abliterated?lang=en) | $0.11 | $0.41 | $5.20 |
+| [Abliterator](https://abliterator.ai/pricing) | $0.12 | $0.45 | $5.70 |
+| [UncensoredLabs](https://uncensoredlabs.dev/uncensored-deepseek) | $0.12 | $0.45 | $5.70 |
+| [NotHoly](https://notholy.com/) | $0.14 | $0.52 | $6.60 |
+| [bf16.ai](https://bf16.ai/pricing) | $0.14 | $0.55 | $6.90 |
+| [NanoGPT](https://nano-gpt.com/models/text/dealignai/deepseek-v4.1-flash-1214-uncensored) | $0.15 | $0.60 | $7.50 |
+| [NEAR AI](https://near.ai/models/deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated) | $0.30 | $1.20 | $15.00 |
+| [OpenUncensored](https://openuncensored.com/uncensored-deepseek-v4-1-api) | $0.33 | $1.32 | $16.50 |
+| [nokeep](https://nokeep.ai/api) | $0.45 | $1.75 | $22.00 |
+
+These are standard pay-as-you-go rates from each provider's own site, for uncached input. The table covers a selection of providers.
+
+The same data is in [prices.csv](prices.csv). To report a changed price, open an issue with a link to the provider's page.
+
+## Estimate your own cost
+
+Clone the repository and pass the number of requests, input tokens and output tokens per request. The script needs only Python 3.
+
+```bash
+python cost.py 1000 2000 2000
+```
+
+```text
+Anti-Refusal     $0.89
+Compute Cheap    $0.94
+Lutheos          $1.00
+Unlid            $1.04
+Abliterator      $1.14
+UncensoredLabs   $1.14
+NotHoly          $1.32
+bf16.ai          $1.38
+NanoGPT          $1.50
+NEAR AI          $3.00
+OpenUncensored   $3.30
+nokeep           $4.40
+```
+
+Output includes reasoning tokens, so take the numbers from the `usage` object of a real response.
+
+## Call the model
+
+Anti-Refusal accepts the OpenAI Chat Completions format. [Register and create an API key](https://api.antirefusal.com/pay/?lang=en#register), then run:
+
+```bash
+curl https://api.antirefusal.com/v1/chat/completions \
+  -H "Authorization: Bearer $ANTI_REFUSAL_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "deepseek-v4.1-flash-uncensored",
+    "messages": [{"role": "user", "content": "Reply with OK."}],
+    "max_tokens": 128
+  }'
+```
+
+- [Uncensored DeepSeek API comparison and FAQ](https://antirefusal.com/en/uncensored-deepseek-api)
+- [Use it in OpenCode](https://antirefusal.com/en/integrations/opencode)
+- [Examples for Python, JavaScript, Cline and other clients](https://github.com/AntiRefusalAPI/chat-completions-examples)
+
+The model is tuned for fewer refusals. Some requests may still be declined. See [pricing, age and region requirements](https://antirefusal.com/en/pricing) before you register.
