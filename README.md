@@ -1,6 +1,6 @@
 # Uncensored DeepSeek API pricing
 
-Input and output prices for the uncensored (abliterated) DeepSeek V4.1 Flash 1214 on 12 API providers, in USD per 1M tokens. Checked on December 25, 2026.
+Input and output prices for the uncensored (abliterated) DeepSeek V4.1 Flash 1214 on 13 API providers, in USD per 1M tokens. Checked on December 25, 2026.
 
 This repository is maintained by [Anti-Refusal](https://antirefusal.com/en/), one of the providers in the table. Anti-Refusal charges **$0.075 for input and $0.37 for output**, prepaid from $5 with no subscription.
 
@@ -15,6 +15,7 @@ This repository is maintained by [Anti-Refusal](https://antirefusal.com/en/), on
 | [NotHoly](https://notholy.com/) | $0.14 | $0.52 | $6.60 |
 | [bf16.ai](https://bf16.ai/pricing) | $0.14 | $0.55 | $6.90 |
 | [NanoGPT](https://nano-gpt.com/models/text/dealignai/deepseek-v4.1-flash-1214-uncensored) | $0.15 | $0.60 | $7.50 |
+| [AI/ML API](https://aimlapi.com/ai-ml-api-pricing) | $0.10 | $1.00 | $11.00 |
 | [NEAR AI](https://near.ai/models/deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated) | $0.30 | $1.20 | $15.00 |
 | [OpenUncensored](https://openuncensored.com/uncensored-deepseek-v4-1-api) | $0.33 | $1.32 | $16.50 |
 | [nokeep](https://nokeep.ai/api) | $0.45 | $1.75 | $22.00 |
@@ -41,6 +42,7 @@ UncensoredLabs   $1.14
 NotHoly          $1.32
 bf16.ai          $1.38
 NanoGPT          $1.50
+AI/ML API        $2.20
 NEAR AI          $3.00
 OpenUncensored   $3.30
 nokeep           $4.40
