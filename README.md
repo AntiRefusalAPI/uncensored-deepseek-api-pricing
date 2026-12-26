@@ -1,17 +1,19 @@
 # Uncensored DeepSeek API pricing
 
-Input and output prices for the uncensored (abliterated) DeepSeek V4.1 Flash 1214 on 13 API providers, in USD per 1M tokens. Checked on December 25, 2026.
+Input and output prices for the uncensored (abliterated) DeepSeek V4.1 Flash 1214 on 15 API providers, in USD per 1M tokens. Uncached input. Prices checked December 26, 2026. The estimates exclude trial credits, fees and per-request rounding. Providers list the 1214 release, but their model weights and settings can differ.
 
-This repository is maintained by [Anti-Refusal](https://antirefusal.com/en/), one of the providers in the table. Anti-Refusal charges **$0.075 for input and $0.37 for output**, prepaid from $5 with no subscription.
+This repository is maintained by [Anti-Refusal](https://antirefusal.com/en/), one of the providers in the table. Anti-Refusal charges **$0.075 for input and $0.15 for output**. Before your first top-up, you can try the text request below without a card if you meet the [free trial conditions](https://antirefusal.com/en/trial-terms) and places are available. Top-ups start at $5 with no subscription.
 
 | Provider | Input | Output | 10M in + 10M out |
 |---|---:|---:|---:|
-| [Anti-Refusal](https://antirefusal.com/en/uncensored-deepseek-api) | $0.075 | $0.37 | $4.45 |
+| [Anti-Refusal](https://antirefusal.com/en/uncensored-deepseek-api) | $0.075 | $0.15 | $2.25 |
+| [Venice](https://api.venice.ai/api/v1/models?type=text) | $0.075 | $0.30 | $3.75 |
 | [Compute Cheap](https://compute.cheap/docs/pricing) | $0.0938 | $0.375 | $4.69 |
 | [Lutheos](https://lutheos.com/en/models/deepseek-v4.1-flash-abliterated) | $0.10 | $0.40 | $5.00 |
 | [Unlid](https://unlid.ai/models/deepseek-v4.1-flash-abliterated?lang=en) | $0.11 | $0.41 | $5.20 |
 | [Abliterator](https://abliterator.ai/pricing) | $0.12 | $0.45 | $5.70 |
 | [UncensoredLabs](https://uncensoredlabs.dev/uncensored-deepseek) | $0.12 | $0.45 | $5.70 |
+| [Sidehop](https://sidehop.com/uncensored-llm-api/) | $0.12 | $0.51 | $6.30 |
 | [NotHoly](https://notholy.com/) | $0.14 | $0.52 | $6.60 |
 | [bf16.ai](https://bf16.ai/pricing) | $0.14 | $0.55 | $6.90 |
 | [NanoGPT](https://nano-gpt.com/models/text/dealignai/deepseek-v4.1-flash-1214-uncensored) | $0.15 | $0.60 | $7.50 |
@@ -20,7 +22,9 @@ This repository is maintained by [Anti-Refusal](https://antirefusal.com/en/), on
 | [OpenUncensored](https://openuncensored.com/uncensored-deepseek-v4-1-api) | $0.33 | $1.32 | $16.50 |
 | [nokeep](https://nokeep.ai/api) | $0.45 | $1.75 | $22.00 |
 
-These are standard pay-as-you-go rates from each provider's own site, for uncached input. The table covers a selection of providers.
+Venice’s API still shows promotional rates after the [advertised end date](https://venice.ai/models/deepseek-v4-1-flash-1214-unrestricted) (regular: $0.15 / $0.60). NotHoly and AI/ML API also show discounts. For NEAR AI, we used the [pricing table](https://near.ai/pricing) and model FAQ. The model page also quotes a different price in its description.
+
+The table uses published pay-as-you-go rates.
 
 The same data is in [prices.csv](prices.csv). To report a changed price, open an issue with a link to the provider's page.
 
@@ -33,12 +37,14 @@ python cost.py 1000 2000 2000
 ```
 
 ```text
-Anti-Refusal     $0.89
+Anti-Refusal     $0.45
+Venice           $0.75
 Compute Cheap    $0.94
 Lutheos          $1.00
 Unlid            $1.04
 Abliterator      $1.14
 UncensoredLabs   $1.14
+Sidehop          $1.26
 NotHoly          $1.32
 bf16.ai          $1.38
 NanoGPT          $1.50
